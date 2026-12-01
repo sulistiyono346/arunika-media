@@ -1,0 +1,18 @@
+Tadi kamu tebak es di nampan logam atau di talenan kayu yang cair duluan? 🧊
+
+Jawabannya: di LOGAM, jauh lebih cepat. Padahal suhu nampan dan talenan sama, sama-sama suhu ruang.
+
+Kok bisa? Es mencair karena menerima panas. Di atas kayu, panas dari ruangan merambat ke es pelan sekali, karena kayu penghantar panas yang buruk. Di atas logam, panas ruangan mengalir lewat nampan ke bagian bawah es dengan cepat. Aluminium menghantar panas lebih dari 1.000 kali lebih baik daripada kayu ek (215 vs 0,17 W/m·K).
+
+Sebab yang sama bikin logam terasa dingin waktu kamu pegang. Logamnya tidak lebih dingin. Ia cuma menyedot panas dari tanganmu jauh lebih cepat, dan kulitmu merasakan aliran panas itu sebagai "dingin". Makanya banyak orang menebak kayu.
+
+Logika yang sama berlaku di dapur: makanan beku yang ditaruh di nampan logam lebih cepat lunak daripada di atas talenan kayu. Mau es di meja lebih awet? Taruh di atas kayu atau kain, jangan di nampan logam.
+
+Satu hal yang sengaja belum kami jawab: piring keramik atau kaca kira-kira ada di posisi mana, dekat logam atau dekat kayu? Tulis tebakanmu di kolom komentar.
+
+📤 Kirim ke teman yang selalu taruh es batu di nampan.
+👉 Follow Arunika, tiap pagi kami bongkar kenapa benda di rumahmu bisa begitu.
+
+Waktu cair di video ini adalah ilustrasi time-lapse, bukan hasil ukur.
+
+Sumber: eksperimen es batu di atas logam vs kayu pada suhu ruang (Thermtest, "Touch Metal, Touch Wood Experiment"); demo es di blok aluminium vs plastik, dua blok diukur bersuhu sama (UCSC Physics Demo, "Ice Melting Blocks"); konduktivitas panas aluminium 215 dan kayu ek 0,17 W/m·K (Engineering ToolBox, "Thermal Conductivity of Common Materials"); kenapa logam terasa lebih dingin daripada kayu (IFLScience, 17 Nov 2024).

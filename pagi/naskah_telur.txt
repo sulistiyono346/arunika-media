@@ -1,0 +1,25 @@
+ARN-72 · Telur SEGAR: tenggelam atau mengapung? · tayang Rab 9 Des 2026 10.00 WIB
+Format: VIDEO PENDEK VO PENDEK ±18,5 dtk (eksperimen 2/4) · VO ElevenLabs Maliq Nganjuk · Flat 2D latar terang · 9:16 · 40 kata ≈ 18,2 dtk pada 2,2 kata/dtk
+PERTANYAAN INTI: Dua telur dicemplungkan ke segelas air; satu tenggelam rebah, satu mengapung. Yang masih segar yang mana? (jawaban: yang TENGGELAM rebah, di dtk 12,3 ≈ 68% durasi, tanpa pembalikan)
+Judul layar (frame 0): Telur SEGAR: tenggelam atau mengapung? (SEGAR kuning, teks di atas kuning biru tua)
+Area aman: teks penting di y 300–1600 (hindari 15% bawah, y>1632) dan x 130–950 (hindari 12% kanan, x>950). Sumber kecil di y≈1560. Tanpa label seri/logo/progress bar di dtk 0–3. Tanpa UI aplikasi apa pun.
+
+A1 (0,0–3,2) Kamu mau goreng telur. Masih bagus nggak?
+[Layar: FRAME 0 dapur terang, Aru di depan kulkas terbuka memegang dua telur, alis berkerut; dua gelas air bening di meja. Teks atas: "Telur SEGAR: tenggelam atau mengapung?" Dtk ~1,5 visual berganti: close-up kedua telur di atas dua gelas, tangan Aru bergoyang ragu (gerak).]
+
+A2 (3,2–5,5) Cemplungkan ke air. Coba tebak:
+[Layar: dua telur jatuh bersamaan ke dua gelas, "plung!", gelembung naik. Pill tengah: "Tebak dulu!"]
+
+A3 (5,5–7,8) yang segar tenggelam, atau mengapung?
+[Layar: telur kiri turun dan rebah di dasar, telur kanan naik ke permukaan. Label besar di atas gelas: TENGGELAM | MENGAPUNG (keduanya kuning).]
+
+A4 (7,8–12,3) Satu rebah di dasar, satu naik. Kunci jawabanmu… tiga, dua…
+[Layar: kamera bergantian kiri-kanan tiap ±1,5 dtk, wajah Aru menatap dua gelas; hitung mundur besar "3… 2…" berdenyut; musik drum roll. Teks kecil dtk 7,8–11,8: "Follow Arunika buat tes dapur berikutnya".]
+
+A5 (12,3–15,0) Yang tenggelam rebah: itu yang segar.
+[Layar: JAWABAN. Gelas kiri menyala, centang hijau, teks besar kuning: "TENGGELAM = SEGAR ✓". Sumber kecil: "USU Extension, 12 Nov 2026 · UNL Extension (info USDA FSIS)". ★ Saran (c), teks layar di puncak: "Kirim ke yang suka nyetok telur 📤"]
+
+A6 (15,0–18,2) Yang mengapung? Sudah tua, belum tentu busuk.
+[Layar: potongan telur kanan: air keluar lewat cangkang (titik-titik kecil), kantong udara di ujung tumpul membesar, telur naik. Teks: "Air menguap lewat cangkang → kantong udara MEMBESAR". Teks kecil: "Mengapung ≠ pasti busuk: pecahkan, cium dulu". Sumber kecil: "UW–Madison Extension · USU Extension". Dtk 16,7–18,2 (≤1,5 dtk) pill penutup: "Telurmu tadi: TENGGELAM atau MENGAPUNG? Tulis di kolom komentar" + logo kecil. Tanpa adegan baru.]
+
+Catatan VO: angka sudah ditulis huruf ("tiga, dua"); jeda wajar setelah "Coba tebak:" dan setelah "dua…". VO tidak dipercepat/diperlambat.

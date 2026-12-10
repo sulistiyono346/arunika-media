@@ -1,0 +1,26 @@
+ARN-73 · THR cuma ada di Indonesia? · Jumat 11 Des 2026 10.00 WIB (cadangan) · Flat 2D latar terang · Uang sehari-hari
+JUDUL LAYAR (frame 0): THR, ada di NEGARA LAIN?
+PERTANYAAN INTI: Sebulan gaji tambahan yang wajib (THR) cuma ada di Indonesia, atau negara lain (Filipina) juga punya?
+Perkiraan: 10 adegan · 123 kata · ±55 dtk (2,2 kata/dtk; adegan padat angka 2,3)
+
+[1 · 0,0–5,9] THR-mu cair — cuma orang Indonesia yang dapat? Coba tebak, negara lain punya juga?
+  Layar: frame 0 Aru buka HP, notif "THR masuk", counter "+1× GAJI" naik di dtk ~2, Si Bocor mengendus koin. Teks: THR, ada di NEGARA LAIN? Visual ganti dtk 1,5 (bola dunia, Indonesia menyala, sisanya "?").
+[2 · 5,9–11,8] Tiap mau hari raya, pasti ada teman kantor yang nanya: "THR udah cair?"
+  Layar: gelembung chat kantor. Teks (a): "Ada satu teman kayak gini, kan?" · dtk 10–15 teks kecil: "Follow Arunika · hitungan uang harian, dibongkar 1 menit"
+[3 · 11,8–17,0] Dia memang berhak nanya. Aturannya Permenaker enam tahun dua ribu enam belas.
+  Layar sumber: "Permenaker No. 6/2016 tentang THR Keagamaan"
+[4 · 17,0–22,9] Kerja setahun lebih? THR-mu satu bulan upah. Baru sebulan? Tetap dapat, dihitung sebagian.
+  Layar: KARTU LAYAK SIMPAN muncul dtk 17 (tampil s.d. dtk 27): "Patokan THR (Permenaker 6/2016) 1) kerja ≥12 bln = 1× upah sebulan 2) 1–<12 bln = (bulan kerja ÷ 12) × upah 3) cair paling lambat H-7 hari rayamu" + "📌 simpan video ini"
+[5 · 22,9–27,0] Dan cairnya paling lambat tujuh hari sebelum hari rayamu.
+[6 · 27,0–32,9] Tapi kalau kamu kerja di negara tetangga, sebulan gaji ini ikut, atau hilang?
+  Layar: Aru menarik koper, amplop THR melayang di atasnya; teks "ikut / hilang?"
+[7 · 32,9–38,6] Kalau ke Filipina: tetap dapat. Wajib, sejak seribu sembilan ratus tujuh puluh lima.
+  Layar sumber: "Presidential Decree No. 851 · 16 Des 1975 · Filipina"
+[8 · 38,6–44,3] Namanya gaji ketiga belas: minimal seperdua belas gaji pokok setahun. Ya, sebulan gaji.
+  Layar: dua batang Indonesia 1× vs Filipina 1×. Teks kirim (c) tepat di puncak: "Kirim ke teman yang tiap tahun nanya 'THR udah cair?'"
+[9 · 44,3–49,5] Tapi nggak nunggu hari raya: cair paling lambat dua puluh empat Desember.
+  Layar: kalender 24 DES dilingkari + teks "apa pun agamanya · karyawan non-manajer, kerja ≥1 bln" (sumber: DOLE, Revised Guidelines 13th Month Pay)
+[10 · 49,5–55,4] Jadi, itu cuma bonus akhir tahun… atau THR juga? Menurutmu: sama, atau beda?
+  Layar: dua kubu "BONUS AKHIR TAHUN" vs "THR JUGA" → "SAMA / BEDA? tulis di kolom komentar" · logo kecil ≤1,5 dtk
+
+Catatan ruang aman: semua teks penting di luar 15% bawah dan 12% kanan layar; padding kiri-kanan ≥130 px.

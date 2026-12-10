@@ -1,0 +1,18 @@
+JUDUL LAYAR (frame 0): JUMAT, kok namanya Jumat?  (kata kunci kuning: JUMAT)
+PERTANYAAN INTI: Jumat itu artinya apa?
+
+A1 (0,0–5,5) Kamu janjian Jumat, tanpa tahu artinya. (selesai ±dtk 2,7) / Coba tebak, Jumat itu artinya apa? (selesai ±dtk 5,5) [Layar: frame 0 Aru menunjuk kalender dinding besar, kotak JUMAT dilingkari kuning; pill "JUMAT, kok namanya Jumat?"; dtk ~1,5 balon ucapan Aru "Ketemu Jumat, ya!"; dtk ~2 tujuh kotak hari menyala berurutan dengan counter 1→7, kotak Jumat berisi "?"]
+A2 (5,5–10,0) Petunjuknya ada di sebelahnya. Kamis, dari bahasa Arab, artinya lima. [Layar: kotak KAMIS membesar, "Kamis ← al-khamis = lima · KBBI VI Daring"]
+A3 (10,0–14,1) Senin dua, Selasa tiga, Rabu empat. Berarti Jumat, enam? [Layar: angka 2-3-4-5 meloncat ke kotak masing-masing, lalu "6?" melayang ke kotak Jumat] [Teks kecil dtk 10–15: Ikuti Arunika: fakta di balik kata yang kamu ucapkan tiap hari] [KARTU LAYAK SIMPAN dtk ~12,5–15,5 "Asal nama hari": Senin ← al-itsnain (dua) · Selasa ← ats-tsulatsa' (tiga) · Rabu ← al-arbi'a' (empat) · Kamis ← al-khamis (lima) · Jumat ← ??? · Sabtu ← as-sabt · Ahad ← al-ahad (satu) / Minggu ← domingo (Portugis) · sumber: KBBI VI Daring; Loan words in Indonesian, Wikipedia]
+A4 (14,1–19,1) Masuk akal. Tapi bahasa Arab untuk enam itu sittah, bukan Jumat. [Layar: "6?" dicoret; "enam = sittah ≠ Jumat"]
+A5 (19,1–25,0) Jadi Jumat bukan angka. Petunjuk kedua: lihat masjid dekat rumahmu tiap Jumat siang. [Layar: kalender bergerak ke kiri, masuk gang dan bangunan masjid; label kecil "ilustrasi simbolis"; tanpa sosok]
+A6 (25,0–30,5) Sandal berjejer, motor parkir sampai ke gang. Semua datang ke satu tempat. [Layar: deretan sandal memanjang, motor berjajar sampai mulut gang; panah-panah dari rumah-rumah menuju satu titik; tanpa sosok]
+A7 (30,5–33,7) Itu jawabannya. Jumat, dari al-jumu'ah: hari berkumpul. [PUNCAK · Layar: kotak Jumat di kalender: "?" berubah jadi "BERKUMPUL" (kuning) · "al-jumu'ah = berkumpul · NU Online, 18 Apr 2025" · teks layar ajakan kirim: "Kirim ke teman yang tadi nebak 'enam' 📤"]
+A8 (33,7–37,8) Tapi tunggu. Sebelum Islam, orang Arab menyebutnya hari 'Arubah. [Layar: kotak Jumat dibalik, sisi belakang bertuliskan 'ARUBAH · "'Arubah → Jumat · NU Online, 14 Des 2018"]
+A9 (37,8–42,8) Nama Jumat lalu disebut langsung di Al-Qur'an, surah Al-Jumu'ah ayat sembilan. [Layar: mushaf terbuka simbolis tanpa teks Arab terbaca + "QS Al-Jumu'ah 62:9 · quran.kemenag.go.id"; label "ilustrasi simbolis"]
+A10 (42,8–48,7) Jadi tiap Jumat siang, saat sandal berjejer di masjid, namanya sedang menjelaskan dirinya. [Layar: kembali ke deretan sandal di masjid, kotak kalender "JUMAT = BERKUMPUL" melayang di atasnya]
+A11 (48,7–51,9) Jujur, tadi kamu nebak enam, atau berkumpul? [Layar: dua kartu "ENAM" | "BERKUMPUL", Aru bertanya sopan]
+Penutup ≤1,5 dtk: logo kecil + "enam / berkumpul?"
+
+Estimasi VO: 114 kata ÷ 2,2 = ±51,8 dtk; + penutup ≤1,5 dtk = ±53,3 dtk (target 50–62).
+Catatan layar (netral platform): semua teks penting di luar 15% bawah (y > 1632 px) dan 12% kanan (x > 950 px) layar 1080×1920; subtitle dan catatan sumber dinaikkan ke y ≤ 1600 (bukan y≈1640 PRB-41).

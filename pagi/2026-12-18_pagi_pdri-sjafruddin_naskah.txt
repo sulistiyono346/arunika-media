@@ -1,0 +1,29 @@
+ARN-74 · Soekarno-Hatta ditangkap, lalu siapa yang memimpin? · Jumat 18 Des 2026 10.00 WIB · Flat 2D latar terang · Sejarah
+JUDUL LAYAR (frame 0): Negara TANPA PRESIDEN, 1948?
+PERTANYAAN INTI: 19 Desember 1948 Belanda menyerbu Yogyakarta dan menawan Soekarno-Hatta. Lalu siapa yang memimpin Indonesia?
+Perkiraan: 11 adegan · 125 kata · ±57 dtk (2,2 kata/dtk) · jawaban di dtk 33,6 (59%)
+
+[1 · 0,0–2,7] Kamu bangun, presidenmu ditangkap. Siapa pemimpinmu?
+  Layar: frame 0 Aru (sebagai "kamu") terduduk kaget di kasur, radio tua di meja bergetar, gelombang suara + teks radio "PRESIDEN DITAWAN". Judul layar: Negara TANPA PRESIDEN, 1948? Visual ganti dtk 1,5: kursi presiden kosong.
+[2 · 2,7–6,8] Wakil presidenmu juga. Coba tebak, siapa yang memimpin Indonesia?
+  Layar: kursi kedua ikut kosong; tanda tanya besar di atas peta Indonesia.
+[3 · 6,8–10,9] Sembilan belas Desember, seribu sembilan ratus empat puluh delapan.
+  Layar: kalender sobek "19 DES 1948" jatuh ke meja. dtk 10–15 teks kecil: "Follow Arunika · fakta sehari-hari, dijawab 1 menit"
+[4 · 10,9–16,8] Subuh, pesawat Belanda membom Maguwo. Hari itu juga Yogyakarta, ibu kota Republik, jatuh.
+  Layar: pesawat + payung penerjun di atas landasan; ganti ke peta Yogyakarta berubah warna. Sumber: "Merdeka.com, 19 Des 2012"
+[5 · 16,8–21,8] Soekarno-Hatta ditawan. Karena itu Belanda bilang: Republik sudah tidak ada.
+  Layar: siluet Soekarno (peci) & Hatta (kacamata) di balik jeruji; stempel "REPUBLIK: TAMAT?". KARTU LAYAK SIMPAN dtk 16,8–21,8: "19 Des 1948 · Agresi Militer II: 1) ±05.00 Maguwo dibom, penerjun turun 2) Yogyakarta, ibu kota RI, diduduki 3) Presiden, Wapres, menteri ditawan 4) Keppres 28/2006: 19 Des = Hari Bela Negara" + "📌 simpan video ini"
+[6 · 21,8–27,7] Tapi sebelum ditawan, mereka sempat mengirim kawat: kalau kami gagal, bentuk pemerintahan darurat.
+  Layar: kertas kawat keluar dari mesin telegraf, label "isi kawat (ringkas)". Sumber: "Tirto.id, 18 Des 2017"
+[7 · 27,7–33,6] Tujuannya satu menteri di Bukittinggi, Sumatra Barat. Bukan jenderal, bukan tentara. Siapa dia?
+  Layar: garis kawat melesat Yogyakarta → Bukittinggi; siluet berjas tanpa wajah, tanda "?".
+[8 · 33,6–39,5] Sjafruddin Prawiranegara. Tiga hari kemudian, di Halaban, dia mengumumkan Pemerintahan Darurat Republik Indonesia.
+  Layar: siluet terbuka → Sjafruddin (kacamata, jas), teks "PDRI · Halaban, 22 Des 1948". Teks kirim (c) di puncak: "Kirim ke teman yang cuma hafal Soekarno-Hatta"
+[9 · 39,5–44,0] Selesai? Tunggu. Kawat itu ternyata tidak pernah sampai ke tangannya.
+  Layar: kertas kawat tersangkut di tengah peta, cap "TIDAK SAMPAI". Sumber: "Detik.com, 18 Des 2024"
+[10 · 44,0–49,9] Jadi dia bergerak tanpa perintah, dan lewat radio, dunia tahu Republik masih ada.
+  Layar: pemancar radio di hutan, gelombang menyebar ke bola dunia, stempel "TAMAT?" dicoret jadi "MASIH ADA". Teks kecil: "PDRI 22 Des 1948 – 13 Jul 1949"
+[11 · 49,9–56,8] Itu sebabnya sembilan belas Desember jadi Hari Bela Negara. Presidenmu ditangkap, Republik tetap punya pemimpin.
+  Layar: kembali ke kamar Aru (callback frame 0), radio kini menyiarkan "REPUBLIK MASIH ADA". Sumber: "Keppres No. 28/2006". Teks: "Tulis BARU TAHU di kolom komentar kalau nama ini baru kamu dengar" · logo kecil ≤1,5 dtk
+
+Catatan ruang aman: semua teks penting di luar 15% bawah dan 12% kanan layar; padding kiri-kanan ≥130 px. Tokoh sejarah digambar flat 2D (bukan foto).

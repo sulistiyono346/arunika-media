@@ -1,0 +1,44 @@
+ARN-75 · Mana Lebih Hemat? #15 · Malam tahun baru: bakar di rumah vs ke alun-alun · Senin 21 Des 2026 10.00 WIB · Flat 2D latar terang · Uang sehari-hari
+JUDUL LAYAR (frame 0): Tahun baru, mana lebih HEMAT?
+PERTANYAAN INTI: Malam tahun baru berempat, bakar-bakaran di rumah atau ke alun-alun/pusat kota, mana yang lebih hemat?
+Perkiraan: 17 adegan (tiap ≤6 dtk) · 153 kata · ±69,8 dtk pada 2,2 kata/dtk (±67 dtk bila adegan angka 2,3) · target 65–72
+
+[1 · 0,0–2,7] Kamu bakar ayam, temanmu ke alun-alun.
+  Layar: frame 0 layar terbelah, kiri Aru mengipasi panggangan di teras (asap mengepul), kanan teman Aru naik motor ke arah lampu kota; Si Bocor duduk di garis tengah memegang dompet. Teks pill: "Tahun baru, mana lebih HEMAT?" (HEMAT kuning). Counter "Rp0" di tengah mulai berputar di dtk ~2. Visual ganti dtk 1,5 (kamera mendekat ke dua sisi). Label seri/logo baru setelah dtk 3.
+[2 · 2,7–5,4] Coba tebak, siapa yang lebih hemat?
+  Layar: dua sisi "RUMAH" vs "ALUN-ALUN", tanda "?" besar di tengah.
+[3 · 5,4–10,4] Kamu pasti punya tetangga yang dari jam delapan sudah kipas-kipas arang.
+  Layar: pill "Kamu pasti kenal 👀" · tetangga ramah berkaos oblong mengipas arang, jam dinding 20.00. Nada hangat. Dtk 10–15 teks kecil: "Follow Arunika · kita adu hitungan uang harian"
+[4 · 10,4–15,8] Empat orang, hitung dari rumah dulu. Ayam satu kilo, empat puluh ribu.
+  Layar: ikon keluarga 4 orang → "Ayam 1 kg = Rp40.000" · sumber "Rp40 rb/kg pasar Jakarta · IDX Channel, 3 Des 2026"
+[5 · 15,8–21,7] Jagung dua kilo, dua puluh empat ribu. Arang dan bumbu, tiga puluh ribu.
+  Layar: "Jagung 2 kg = Rp24.000" · sumber "Rp12 rb/kg (3–4 buah) · detikJabar, 31 Des 2024" → "Arang Rp15.000 + bumbu Rp15.000" · sumber "arang Rp5 rb/plastik besar × 3 · detikJatim, 28 Des 2025 · bumbu = *angka contoh ilustrasi".
+  KARTU LAYAK SIMPAN (PRB-62/65) muncul dtk 20,5–24,0: "PATOKAN HARGA MALAM TAHUN BARU · Ayam Rp40 rb/kg · Jagung Rp12 rb/kg · Arang Rp5 rb/plastik · Pertalite Rp10 rb/L · Parkir dadakan Rp15 rb/motor" + "📌 simpan video ini buat tanggal 31". (Tanpa total, tanpa kembang api.)
+[6 · 21,7–24,0] Tapi tim alun-alun juga bayar.
+  Layar: kartu layak simpan masih tampil; sisi ALUN-ALUN menyala.
+[7 · 24,0–27,6] Bensin dua motor, dua liter, dua puluh ribu.
+  Layar: "2 L × Rp10.000 = Rp20.000" · sumber "Pertalite Rp10.000/L · iNews, 16 Des 2026 · 1 L per motor PP = asumsi"
+[8 · 27,6–30,8] Parkir dadakan, lima belas ribu per motor.
+  Layar: juru parkir dengan peluit, "2 × Rp15.000 = Rp30.000" · sumber "parkir motor malam tahun baru Rp15 rb · Investor Trust, 31 Des 2024".
+[9 · 30,8–35,3] Jajan jagung bakar dan minum, dua puluh lima ribu seorang.
+  Layar: "4 × Rp25.000 = Rp100.000" · sumber "*angka contoh ilustrasi"
+[10 · 35,3–37,6] Kembang apinya? Gratis, tinggal mendongak.
+  Layar: langit kota penuh kembang api, Aru dan teman mendongak, label "Rp0".
+[11 · 37,6–43,5] Jadi alun-alun seratus lima puluh ribu. Rumah? Sembilan puluh empat ribu. Rumah menang.
+  Layar: dua batang "ALUN-ALUN Rp150.000" vs "RUMAH Rp94.000", piala kecil ke sisi rumah · sumber "*contoh hitungan dari harga di atas".
+[12 · 43,5–48,6] Selesai? Tunggu. Di rumah, siapa yang mau tahun barunya sepi?
+  Layar: piala goyah; anak-anak di teras menatap langit kosong.
+[13 · 48,6–52,2] Satu kotak kembang api, seratus empat puluh ribu.
+  Layar: kotak kembang api 25 tembakan diletakkan di teras, Si Bocor menyalakan sumbunya dan menggigit dompet · "Rp140.000" · sumber "kembang api kotak 25 tembakan · Suara.com, 28 Des 2024"
+[14 · 52,2–55,8] Rumah jadi dua ratus tiga puluh empat ribu.
+  Layar: counter rumah naik "Rp94.000 + Rp140.000 = Rp234.000" · sumber "*contoh hitungan".
+  ★ AJAKAN KIRIM (teks layar, muncul tepat saat Rp234.000): "Kirim ke teman yang sudah beli kembang api duluan 📤"
+[15 · 55,8–61,7] Alun-alun tiba-tiba lebih hemat. Jadi yang mahal bukan ayamnya, tapi kembang api sendiri.
+  Layar: piala pindah ke ALUN-ALUN → ayam dicoret "bukan ini", kotak kembang api disorot kuning
+[16 · 61,7–66,2] Mau paling hemat? Bakar di rumah, tonton kembang api tetangga.
+  Layar: jalan tengah: keluarga Aru di teras dengan jagung bakar, menonton kembang api dari rumah sebelah.
+[17 · 66,2–69,8] Kamu tim bakar di rumah, atau tim alun-alun?
+  Layar: pill "Tim RUMAH atau ALUN-ALUN? Tulis satu kata di kolom komentar" · logo kecil ≤1,5 dtk · teks kecil "*contoh hitungan ilustrasi, bukan saran keuangan".
+
+Catatan hitungan: 4 orang, 2 motor. Rumah = ayam 1 kg Rp40.000 + jagung 2 kg Rp24.000 + arang 3 plastik Rp15.000 + bumbu Rp15.000 = Rp94.000 (+ kembang api Rp140.000 = Rp234.000). Alun-alun = bensin 2 L Rp20.000 + parkir 2 motor Rp30.000 + jajan 4 × Rp25.000 = Rp150.000. Belum dihitung: bensin terbuang saat macet pulang, gas/kompor, terompet. Harga tiap kota bisa beda, dibulatkan.
+Catatan ruang aman: semua teks penting (pill, angka, sumber, kartu, ajakan kirim) di luar 15% bawah (y < 1630 px) dan 12% kanan layar (x < 950 px); teks sumber di y≈1540, bukan 1640. Padding kiri ≥130 px. Tanpa UI aplikasi tertentu.
